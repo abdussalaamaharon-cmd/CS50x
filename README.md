@@ -2,12 +2,13 @@
 print(
 'Week 0
 ...
+Starting From Scratch
 
 Week 1
 ...
 Hello, Me
 Mario (Less) or Mario (More)
-Cash or Credit.
+Cash or Credit
 
 Week 2
 ...
