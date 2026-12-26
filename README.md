@@ -1,5 +1,6 @@
 # CS50x
-print("""Week 0
+print(
+'Week 0
 ...
 
 Week 1
@@ -56,4 +57,4 @@ Birthdays
 Finance
 
 Week 10
-Final Project""")
+Final Project')
